@@ -1,864 +1,141 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ali Raza - Resume</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Poppins', sans-serif;
-            background: #ffffff;
-            color: #1a1a1a;
-            line-height: 1.6;
-            padding: 2rem;
-        }
-
-        .resume-container {
-            max-width: 900px;
-            margin: 0 auto;
-            background: #ffffff;
-            box-shadow: 0 0 30px rgba(0,0,0,0.1);
-            padding: 3rem;
-        }
-
-        .resume-header {
-            text-align: center;
-            border-bottom: 3px solid #6366f1;
-            padding-bottom: 2rem;
-            margin-bottom: 2rem;
-        }
-
-        .resume-header h1 {
-            font-size: 2.5rem;
-            color: #6366f1;
-            margin-bottom: 0.5rem;
-            font-weight: 800;
-        }
-
-        .resume-header .title {
-            font-size: 1.2rem;
-            color: #666;
-            margin-bottom: 1rem;
-        }
-
-        .resume-header .contact-info {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 1.5rem;
-            font-size: 0.9rem;
-            color: #555;
-        }
-
-        .resume-header .contact-info span {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-
-        .resume-section {
-            margin-bottom: 2.5rem;
-        }
-
-        .section-title {
-            font-size: 1.5rem;
-            color: #6366f1;
-            border-bottom: 2px solid #6366f1;
-            padding-bottom: 0.5rem;
-            margin-bottom: 1.5rem;
-            font-weight: 700;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-
-        .section-title i {
-            font-size: 1.3rem;
-        }
-
-        .summary {
-            font-size: 1rem;
-            line-height: 1.8;
-            color: #444;
-            text-align: justify;
-        }
-
-        .experience-item, .education-item {
-            margin-bottom: 2rem;
-            padding-left: 1.5rem;
-            border-left: 3px solid #e0e7ff;
-            padding-bottom: 1.5rem;
-        }
-
-        .experience-item:last-child, .education-item:last-child {
-            border-left: none;
-            padding-left: 0;
-        }
-
-        .job-title {
-            font-size: 1.3rem;
-            font-weight: 700;
-            color: #1a1a1a;
-            margin-bottom: 0.3rem;
-        }
-
-        .company {
-            font-size: 1.1rem;
-            color: #6366f1;
-            font-weight: 600;
-            margin-bottom: 0.3rem;
-        }
-
-        .duration {
-            font-size: 0.9rem;
-            color: #666;
-            margin-bottom: 0.5rem;
-            font-style: italic;
-        }
-
-        .location {
-            font-size: 0.85rem;
-            color: #888;
-            margin-bottom: 1rem;
-        }
-
-        .job-description {
-            font-size: 0.95rem;
-            color: #444;
-            line-height: 1.7;
-            margin-bottom: 0.8rem;
-        }
-
-        .achievements {
-            list-style: none;
-            padding-left: 0;
-        }
-
-        .achievements li {
-            font-size: 0.9rem;
-            color: #555;
-            margin-bottom: 0.5rem;
-            padding-left: 1.5rem;
-            position: relative;
-        }
-
-        .achievements li:before {
-            content: "▸";
-            position: absolute;
-            left: 0;
-            color: #6366f1;
-            font-weight: bold;
-        }
-
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1rem;
-        }
-
-        .skill-category {
-            background: #f8f9ff;
-            padding: 1rem;
-            border-radius: 8px;
-            border-left: 4px solid #6366f1;
-        }
-
-        .skill-category h4 {
-            font-size: 1rem;
-            color: #6366f1;
-            margin-bottom: 0.8rem;
-            font-weight: 600;
-        }
-
-        .skill-tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-        }
-
-        .skill-tag {
-            background: #6366f1;
-            color: white;
-            padding: 0.3rem 0.8rem;
-            border-radius: 20px;
-            font-size: 0.85rem;
-            font-weight: 500;
-        }
-
-        .education-item h3 {
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: #1a1a1a;
-            margin-bottom: 0.3rem;
-        }
-
-        .education-item .institution {
-            font-size: 1rem;
-            color: #6366f1;
-            font-weight: 600;
-            margin-bottom: 0.3rem;
-        }
-
-        .education-item .location {
-            font-size: 0.9rem;
-            color: #666;
-            margin-bottom: 0.5rem;
-        }
-
-        .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 1.5rem;
-        }
-
-        .project-item {
-            background: #f8f9ff;
-            padding: 1.2rem;
-            border-radius: 8px;
-            border-left: 4px solid #6366f1;
-        }
-
-        .project-item h4 {
-            font-size: 1.1rem;
-            color: #1a1a1a;
-            margin-bottom: 0.5rem;
-            font-weight: 600;
-        }
-
-        .project-item p {
-            font-size: 0.9rem;
-            color: #555;
-            line-height: 1.6;
-        }
-
-        .project-tech {
-            margin-top: 0.8rem;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.4rem;
-        }
-
-        .project-tech span {
-            background: #e0e7ff;
-            color: #6366f1;
-            padding: 0.2rem 0.6rem;
-            border-radius: 15px;
-            font-size: 0.75rem;
-            font-weight: 500;
-        }
-
-        @media print {
-            * {
-                -webkit-print-color-adjust: exact;
-                print-color-adjust: exact;
-            }
-            
-            body {
-                padding: 0;
-                margin: 0;
-                background: white;
-            }
-            
-            @page {
-                size: A4;
-                margin: 1.5cm 1.2cm;
-            }
-            
-            .resume-container {
-                box-shadow: none;
-                padding: 0;
-                max-width: 100%;
-                margin: 0;
-            }
-            
-            .resume-header {
-                padding-bottom: 1.2rem;
-                margin-bottom: 1.5rem;
-                border-bottom: 2px solid #6366f1;
-            }
-            
-            .resume-header h1 {
-                font-size: 2rem;
-                margin-bottom: 0.3rem;
-            }
-            
-            .resume-header .title {
-                font-size: 1rem;
-                margin-bottom: 0.8rem;
-            }
-            
-            .resume-header .contact-info {
-                font-size: 0.75rem;
-                gap: 1rem;
-                line-height: 1.4;
-            }
-            
-            .resume-section {
-                margin-bottom: 1.8rem;
-            }
-            
-            .section-title {
-                font-size: 1.2rem;
-                padding-bottom: 0.4rem;
-                margin-bottom: 1rem;
-                page-break-after: avoid;
-            }
-            
-            .section-title i {
-                font-size: 1.1rem;
-            }
-            
-            .summary {
-                font-size: 0.9rem;
-                line-height: 1.6;
-                margin-bottom: 0;
-            }
-            
-            .experience-item, .education-item {
-                margin-bottom: 1.5rem;
-                padding-left: 1rem;
-                padding-bottom: 1.2rem;
-                page-break-inside: avoid;
-            }
-            
-            .job-title {
-                font-size: 1.1rem;
-                margin-bottom: 0.2rem;
-            }
-            
-            .company {
-                font-size: 0.95rem;
-                margin-bottom: 0.2rem;
-            }
-            
-            .duration {
-                font-size: 0.8rem;
-                margin-bottom: 0.3rem;
-            }
-            
-            .location {
-                font-size: 0.75rem;
-                margin-bottom: 0.8rem;
-            }
-            
-            .job-description {
-                font-size: 0.85rem;
-                line-height: 1.5;
-                margin-bottom: 0.6rem;
-            }
-            
-            .achievements {
-                margin-bottom: 0.6rem;
-            }
-            
-            .achievements li {
-                font-size: 0.8rem;
-                margin-bottom: 0.3rem;
-                line-height: 1.4;
-            }
-            
-            .skill-tags {
-                gap: 0.4rem;
-            }
-            
-            .skill-tag {
-                padding: 0.2rem 0.6rem;
-                font-size: 0.75rem;
-            }
-            
-            .skills-grid {
-                grid-template-columns: repeat(3, 1fr);
-                gap: 0.8rem;
-            }
-            
-            .skill-category {
-                padding: 0.8rem;
-            }
-            
-            .skill-category h4 {
-                font-size: 0.9rem;
-                margin-bottom: 0.6rem;
-            }
-            
-            .projects-grid {
-                grid-template-columns: repeat(2, 1fr);
-                gap: 1rem;
-            }
-            
-            .project-item {
-                padding: 1rem;
-                page-break-inside: avoid;
-            }
-            
-            .project-item h4 {
-                font-size: 1rem;
-                margin-bottom: 0.4rem;
-            }
-            
-            .project-item p {
-                font-size: 0.8rem;
-                line-height: 1.4;
-            }
-            
-            .project-tech {
-                margin-top: 0.6rem;
-                gap: 0.3rem;
-            }
-            
-            .project-tech span {
-                padding: 0.15rem 0.5rem;
-                font-size: 0.7rem;
-            }
-            
-            .education-item h3 {
-                font-size: 1.05rem;
-                margin-bottom: 0.2rem;
-            }
-            
-            .education-item .institution {
-                font-size: 0.9rem;
-                margin-bottom: 0.2rem;
-            }
-            
-            .education-item .location {
-                font-size: 0.8rem;
-                margin-bottom: 0.4rem;
-            }
-            
-            .education-item p {
-                font-size: 0.85rem;
-                line-height: 1.5;
-            }
-            
-            .print-btn {
-                display: none !important;
-            }
-            
-            /* Prevent page breaks in awkward places */
-            .resume-section:last-child {
-                page-break-after: auto;
-            }
-            
-            /* Ensure sections don't break awkwardly */
-            h2.section-title {
-                page-break-after: avoid;
-                page-break-inside: avoid;
-            }
-        }
-
-        .print-btn {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            padding: 1rem 2rem;
-            background: #6366f1;
-            color: white;
-            border: none;
-            border-radius: 8px;
-            cursor: pointer;
-            font-size: 1rem;
-            box-shadow: 0 4px 12px rgba(99,102,241,0.3);
-            z-index: 1000;
-            font-family: 'Poppins', sans-serif;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            transition: all 0.3s ease;
-        }
-
-        .print-btn:hover {
-            background: #4f46e5;
-            transform: translateY(-2px);
-            box-shadow: 0 6px 16px rgba(99,102,241,0.4);
-        }
-
-        @media (max-width: 768px) {
-            .skills-grid, .projects-grid {
-                grid-template-columns: 1fr;
-            }
-            .resume-header .contact-info {
-                flex-direction: column;
-                gap: 0.5rem;
-            }
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ali Raza Qureshi — CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --ink:#1c1915; --muted:#5e584e; --pine:#1d4f45; --line:#d9d1c3; --paper:#fffdf8; --bg:#f3efe6; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font-family:Outfit, "Segoe UI", sans-serif; line-height:1.45; }
+    .sheet { width:min(860px, calc(100% - 2rem)); margin:1.5rem auto 5rem; background:var(--paper); border:1px solid var(--line); padding:2.2rem 2.4rem 2.6rem; }
+    header h1 { font-family:Fraunces, Georgia, serif; font-weight:560; font-size:2.6rem; letter-spacing:-0.04em; margin:0; line-height:1; }
+    .role { margin:0.35rem 0 0.8rem; color:var(--pine); font-weight:650; }
+    .contacts { display:flex; flex-wrap:wrap; gap:0.35rem 0.9rem; color:var(--muted); font-size:0.92rem; }
+    .contacts a { color:var(--pine); text-decoration:none; }
+    h2 { font-size:0.78rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--pine); border-bottom:1px solid var(--line); padding-bottom:0.3rem; margin:1.4rem 0 0.7rem; }
+    p { margin:0.35rem 0; }
+    .item { margin:0 0 0.95rem; }
+    .item h3 { margin:0; font-size:1.05rem; }
+    .meta { color:var(--muted); font-size:0.92rem; }
+    ul { margin:0.3rem 0 0; padding-left:1.1rem; }
+    li { margin:0.15rem 0; }
+    .cols { display:grid; grid-template-columns:1fr 1fr; gap:0.2rem 1.4rem; }
+    .print-btn { position:fixed; right:1.2rem; bottom:1.2rem; background:#1d4f45; color:#f4fff9; border:0; border-radius:999px; padding:0.8rem 1.1rem; font:600 0.95rem Outfit, sans-serif; cursor:pointer; }
+    .back { display:inline-block; margin-bottom:0.8rem; color:var(--muted); text-decoration:none; }
+    @media print {
+      body { background:#fff; }
+      .sheet { width:auto; margin:0; border:0; padding:0; }
+      .print-btn, .back { display:none; }
+      a { color:inherit; text-decoration:none; }
+      .item, h2 { break-inside:avoid; }
+    }
+    @media (max-width:700px) { .cols { grid-template-columns:1fr; } .sheet { padding:1.3rem; } }
+  </style>
 </head>
 <body>
-    <div class="resume-container">
-        <!-- Header -->
-        <div class="resume-header">
-            <h1>Ali Raza</h1>
-            <div class="title">Full-Stack Software Engineer</div>
-            <div class="contact-info">
-                <span><i class="fas fa-envelope"></i> ali.raza.qureshi383@gmail.com</span>
-                <span><i class="fab fa-whatsapp"></i> +92 3034093515</span>
-                <span><i class="fas fa-map-marker-alt"></i> Remote, Available Worldwide</span>
-                <span><i class="fas fa-globe"></i> aliraza22-net.github.io/alirazaqureshi383.github.io</span>
-                <span><i class="fab fa-linkedin"></i> linkedin.com/in/ali-raza-qureshi-66a39023a</span>
-                <span><i class="fab fa-github"></i> github.com/aliraza22-net</span>
-            </div>
-        </div>
+  <article class="sheet">
+    <a class="back" href="../index.html">← Portfolio</a>
+    <a class="back" href="Resume.pdf" download style="margin-left:1rem">Download PDF</a>
+    <header>
+      <h1>Ali Raza Qureshi</h1>
+      <p class="role">Senior Full Stack Engineer · Full Stack &amp; AI Engineer</p>
+      <div class="contacts">
+        <span>Lahore, Punjab, Pakistan</span>
+        <a href="mailto:ali.raza.qureshi383@gmail.com">ali.raza.qureshi383@gmail.com</a>
+        <a href="tel:+923034093515">+92 303 4093515</a>
+        <a href="https://www.linkedin.com/in/ali-raza-qureshi/">linkedin.com/in/ali-raza-qureshi</a>
+        <a href="https://github.com/aliraza22-net">github.com/aliraza22-net</a>
+        <a href="https://aliraza22-net.github.io/alirazaqureshi383.github.io/">Portfolio</a>
+      </div>
+    </header>
 
-        <!-- Professional Summary -->
-        <div class="resume-section">
-            <h2 class="section-title">
-                <i class="fas fa-user"></i>
-                Professional Summary
-            </h2>
-            <p class="summary">
-                Experienced Full-Stack Software Engineer with 10+ years of expertise in MERN stack, React Native, 
-                and cloud technologies. Proven track record of delivering 50+ successful projects across diverse industries, 
-                from e-commerce platforms to mobile applications with 2000+ daily active users. Specialized in building 
-                scalable, high-performance applications using React.js, Node.js, Express, MongoDB, and AWS. Extensive 
-                experience in cross-platform mobile app development for iOS and Android using React Native. Strong 
-                background in DevOps practices, API development, and cloud architecture. Passionate about creating 
-                innovative solutions that drive business success while maintaining technical excellence.
-            </p>
-        </div>
+    <h2>Summary</h2>
+    <p>Senior full-stack engineer with 9+ years shipping web and mobile products, and 50+ products delivered. I take a feature from the database to the app store: TypeScript, React, React Native, Node.js and AWS. Recent work puts AI inside those products — voice agents, RAG chatbots and a Google Drive agent. I work remotely with an international team at Blonk Group and I am open to remote full-stack and AI engineering roles. English. JavaScript: passed the LinkedIn Skill Assessment.</p>
 
-        <!-- Work Experience -->
-        <div class="resume-section">
-            <h2 class="section-title">
-                <i class="fas fa-briefcase"></i>
-                Work Experience
-            </h2>
+    <h2>Experience</h2>
+    <section class="item">
+      <h3>Full Stack Developer · Blonk Group</h3>
+      <div class="meta">Apr 2024 — Present · WP. Kuala Lumpur, Malaysia · Remote · Full-time</div>
+      <ul>
+        <li>Full-stack engineer on Blonk’s executive search platform (web, mobile and back office), working remotely with an international team.</li>
+        <li>Develop and maintain the React Native mobile app used by candidates and recruiters.</li>
+        <li>Delivered revamps across the product, modernising older screens and flows.</li>
+        <li>Improved performance and stability by optimising APIs and app screens.</li>
+      </ul>
+    </section>
+    <section class="item">
+      <h3>Senior Software Engineer · Hashlogics</h3>
+      <div class="meta">Feb 2023 — Apr 2024 · Lahore, Pakistan · On-site · Full-time</div>
+      <ul>
+        <li>Senior engineer building client web and mobile products end to end.</li>
+        <li>Shipped React Native and React apps for clients, from first build to store release.</li>
+        <li>Revamped and modernised legacy codebases so teams could ship faster.</li>
+        <li>Profiled and optimised slow APIs and screens.</li>
+      </ul>
+    </section>
+    <section class="item">
+      <h3>Senior Software Engineer · Aldaim Solutions (#ADS)</h3>
+      <div class="meta">Oct 2020 — Feb 2023 · Lahore, Pakistan · On-site · Full-time</div>
+      <ul>
+        <li>Built hybrid mobile apps and web products with React Native, Redux, Next.js and NestJS.</li>
+        <li>Shipped REST APIs and cloud deployments on Heroku and AWS Lambda.</li>
+        <li>Released apps with Xcode and Android Studio, including App Store optimisation.</li>
+      </ul>
+    </section>
+    <section class="item">
+      <h3>Software Engineer · Stackup Solutions</h3>
+      <div class="meta">Nov 2018 — Oct 2020 · Lahore, Pakistan · On-site · Full-time</div>
+      <ul>
+        <li>Built JavaScript and TypeScript products with MongoDB, Mongoose and Prisma.</li>
+        <li>Designed mobile interfaces and ran services on AWS Elastic Beanstalk with PM2.</li>
+      </ul>
+    </section>
+    <section class="item">
+      <h3>Software Engineer · ID LOGIX (Pvt) Ltd</h3>
+      <div class="meta">May 2017 — Nov 2018 · Lahore, Pakistan · On-site · Full-time</div>
+      <ul>
+        <li>Software engineering role in Lahore. This is where nine years of product work started.</li>
+      </ul>
+    </section>
 
-            <div class="experience-item">
-                <div class="job-title">Full Stack Developer</div>
-                <div class="company">Blonk Group</div>
-                <div class="duration">April 2024 – Present · 1 year 9 months</div>
-                <div class="location"><i class="fas fa-map-marker-alt"></i> WP. Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia · Remote</div>
-                <p class="job-description">
-                    Leading full-stack development initiatives, architecting scalable solutions, and implementing 
-                    DevOps best practices. Working with modern JavaScript frameworks and cloud technologies to 
-                    deliver high-performance applications.
-                </p>
-                <ul class="achievements">
-                    <li>Architecting and developing enterprise-level full-stack applications</li>
-                    <li>Implementing DevOps practices and CI/CD pipelines</li>
-                    <li>Working with modern JavaScript frameworks and cloud technologies</li>
-                    <li>Delivering high-performance, scalable solutions</li>
-                </ul>
-                <div class="skill-tags">
-                    <span>DevOps</span>
-                    <span>JavaScript</span>
-                    <span>Full-Stack Development</span>
-                    <span>Cloud Architecture</span>
-                </div>
-            </div>
-
-            <div class="experience-item">
-                <div class="job-title">Senior Software Engineer</div>
-                <div class="company">Hashlogics</div>
-                <div class="duration">February 2023 – April 2024 · 1 year 3 months</div>
-                <div class="location"><i class="fas fa-map-marker-alt"></i> Lahore, Punjab, Pakistan · On-site</div>
-                <p class="job-description">
-                    Led development of enterprise-level applications using MERN stack and TypeScript. 
-                    Architected scalable solutions, mentored junior developers, and implemented best practices 
-                    for code quality and performance optimization.
-                </p>
-                <ul class="achievements">
-                    <li>Led development of enterprise-level MERN stack applications</li>
-                    <li>Mentored junior developers and implemented coding best practices</li>
-                    <li>Architected scalable solutions for high-traffic applications</li>
-                    <li>Optimized application performance and code quality</li>
-                </ul>
-                <div class="skill-tags">
-                    <span>JavaScript</span>
-                    <span>TypeScript</span>
-                    <span>MERN Stack</span>
-                    <span>Team Leadership</span>
-                    <span>AWS</span>
-                </div>
-            </div>
-
-            <div class="experience-item">
-                <div class="job-title">Senior Software Engineer</div>
-                <div class="company">Aldaim Solutions (#ADS)</div>
-                <div class="duration">October 2020 – February 2023 · 2 years 5 months</div>
-                <div class="location"><i class="fas fa-map-marker-alt"></i> Lahore, Punjab, Pakistan · On-site</div>
-                <p class="job-description">
-                    Developed full-stack web applications and cross-platform mobile apps using React Native and Redux. 
-                    Built scalable backend APIs, implemented real-time features with Socket.io, and deployed 
-                    applications to AWS cloud infrastructure.
-                </p>
-                <ul class="achievements">
-                    <li>Developed full-stack web and mobile applications</li>
-                    <li>Built scalable backend APIs with Node.js and Express</li>
-                    <li>Implemented real-time features using Socket.io</li>
-                    <li>Deployed applications to AWS cloud infrastructure</li>
-                </ul>
-                <div class="skill-tags">
-                    <span>React Native</span>
-                    <span>Redux.js</span>
-                    <span>Node.js</span>
-                    <span>MongoDB</span>
-                    <span>Firebase</span>
-                    <span>AWS</span>
-                </div>
-            </div>
-
-            <div class="experience-item">
-                <div class="job-title">Software Engineer</div>
-                <div class="company">Stackup Solutions</div>
-                <div class="duration">November 2018 – October 2020 · 2 years</div>
-                <div class="location"><i class="fas fa-map-marker-alt"></i> Lahore, Punjab, Pakistan · On-site</div>
-                <p class="job-description">
-                    Specialized in building high-performance mobile applications for iOS and Android using React Native. 
-                    Published multiple apps on App Store and Play Store, achieving 10K+ downloads. 
-                    Implemented complex features including real-time chat, push notifications, and payment integrations.
-                </p>
-                <ul class="achievements">
-                    <li>Published multiple apps on App Store and Play Store</li>
-                    <li>Achieved 10K+ downloads for mobile applications</li>
-                    <li>Implemented real-time chat and push notifications</li>
-                    <li>Integrated payment gateways and third-party services</li>
-                </ul>
-                <div class="skill-tags">
-                    <span>JavaScript</span>
-                    <span>TypeScript</span>
-                    <span>React Native</span>
-                    <span>Mobile Apps</span>
-                    <span>App Store</span>
-                    <span>Play Store</span>
-                </div>
-            </div>
-
-            <div class="experience-item">
-                <div class="job-title">Software Engineer</div>
-                <div class="company">ID LOGIX (Pvt) Ltd</div>
-                <div class="duration">May 2017 – November 2018 · 1 year 7 months</div>
-                <div class="location"><i class="fas fa-map-marker-alt"></i> Lahore, Punjab, Pakistan · On-site</div>
-                <p class="job-description">
-                    Developed cross-platform mobile applications using React Native CLI and Expo. 
-                    Collaborated with design teams to implement pixel-perfect UIs, integrated third-party 
-                    services, and optimized app performance for better user experience.
-                </p>
-                <ul class="achievements">
-                    <li>Developed cross-platform mobile applications</li>
-                    <li>Collaborated with design teams for UI/UX implementation</li>
-                    <li>Integrated third-party services and APIs</li>
-                    <li>Optimized app performance and user experience</li>
-                </ul>
-                <div class="skill-tags">
-                    <span>React Native</span>
-                    <span>React Native CLI</span>
-                    <span>Expo</span>
-                    <span>UI/UX</span>
-                    <span>JavaScript</span>
-                </div>
-            </div>
-        </div>
-
-        <!-- Technical Skills -->
-        <div class="resume-section">
-            <h2 class="section-title">
-                <i class="fas fa-code"></i>
-                Technical Skills
-            </h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h4>Frontend Development</h4>
-                    <div class="skill-tags">
-                        <span class="skill-tag">JavaScript (ES6+)</span>
-                        <span class="skill-tag">TypeScript</span>
-                        <span class="skill-tag">React.js</span>
-                        <span class="skill-tag">Next.js</span>
-                        <span class="skill-tag">HTML5/CSS3</span>
-                        <span class="skill-tag">Tailwind CSS</span>
-                        <span class="skill-tag">SCSS</span>
-                        <span class="skill-tag">Redux</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h4>Mobile Development</h4>
-                    <div class="skill-tags">
-                        <span class="skill-tag">React Native</span>
-                        <span class="skill-tag">Flutter</span>
-                        <span class="skill-tag">iOS Development</span>
-                        <span class="skill-tag">Android Development</span>
-                        <span class="skill-tag">App Store</span>
-                        <span class="skill-tag">Play Store</span>
-                        <span class="skill-tag">Expo</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h4>Backend & Database</h4>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Node.js</span>
-                        <span class="skill-tag">Express.js</span>
-                        <span class="skill-tag">MongoDB</span>
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">ASP.NET</span>
-                        <span class="skill-tag">PostgreSQL</span>
-                        <span class="skill-tag">Redis</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h4>Cloud & DevOps</h4>
-                    <div class="skill-tags">
-                        <span class="skill-tag">AWS</span>
-                        <span class="skill-tag">Docker</span>
-                        <span class="skill-tag">CI/CD</span>
-                        <span class="skill-tag">Git/GitHub</span>
-                        <span class="skill-tag">Kubernetes</span>
-                        <span class="skill-tag">Terraform</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h4>APIs & Services</h4>
-                    <div class="skill-tags">
-                        <span class="skill-tag">RESTful APIs</span>
-                        <span class="skill-tag">GraphQL</span>
-                        <span class="skill-tag">Socket.io</span>
-                        <span class="skill-tag">Firebase</span>
-                        <span class="skill-tag">WebRTC</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h4>Additional Technologies</h4>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Web3</span>
-                        <span class="skill-tag">Solidity</span>
-                        <span class="skill-tag">GSAP</span>
-                        <span class="skill-tag">Framer Motion</span>
-                        <span class="skill-tag">Jest</span>
-                        <span class="skill-tag">Nodemailer</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Key Projects -->
-        <div class="resume-section">
-            <h2 class="section-title">
-                <i class="fas fa-project-diagram"></i>
-                Key Projects
-            </h2>
-            <div class="projects-grid">
-                <div class="project-item">
-                    <h4>Social Hall HQ</h4>
-                    <p>Full-stack dating platform with 2000+ daily active users. Built with Next.js, TypeScript, MongoDB, and Next-SEO.</p>
-                    <div class="project-tech">
-                        <span>Next.js</span>
-                        <span>TypeScript</span>
-                        <span>MongoDB</span>
-                        <span>AWS</span>
-                    </div>
-                </div>
-                <div class="project-item">
-                    <h4>SmartKart E-commerce</h4>
-                    <p>E-commerce platform with blockchain-based NFT Warranty (ERC721 Token). Hybrid backend using Express, Solidity, and Hardhat.</p>
-                    <div class="project-tech">
-                        <span>Next.js</span>
-                        <span>Solidity</span>
-                        <span>Web3</span>
-                        <span>Blockchain</span>
-                    </div>
-                </div>
-                <div class="project-item">
-                    <h4>Connect The Docs</h4>
-                    <p>Healthcare platform connecting patients and doctors with AI diagnosis, doctor recommendations, and real-time messaging.</p>
-                    <div class="project-tech">
-                        <span>React</span>
-                        <span>Node.js</span>
-                        <span>Socket.io</span>
-                        <span>AI/ML</span>
-                    </div>
-                </div>
-                <div class="project-item">
-                    <h4>Sunshine Joy E-commerce</h4>
-                    <p>Complete e-commerce platform with Canva-like design interface. Built with MERN stack.</p>
-                    <div class="project-tech">
-                        <span>React</span>
-                        <span>Node.js</span>
-                        <span>MongoDB</span>
-                        <span>MERN</span>
-                    </div>
-                </div>
-                <div class="project-item">
-                    <h4>React Room</h4>
-                    <p>Audio/Video conferencing web application using Dolby's Voxeet SDK with Firebase real-time database.</p>
-                    <div class="project-tech">
-                        <span>React</span>
-                        <span>Firebase</span>
-                        <span>WebRTC</span>
-                        <span>Dolby SDK</span>
-                    </div>
-                </div>
-                <div class="project-item">
-                    <h4>Instagram Clone</h4>
-                    <p>Full-featured Instagram clone with authentication, posts, stories, and real-time updates using React Native and Firebase.</p>
-                    <div class="project-tech">
-                        <span>React Native</span>
-                        <span>Firebase</span>
-                        <span>Real-time DB</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Education -->
-        <div class="resume-section">
-            <h2 class="section-title">
-                <i class="fas fa-graduation-cap"></i>
-                Education
-            </h2>
-            <div class="education-item">
-                <h3>Master of Computer Science</h3>
-                <div class="institution">COMSATS University</div>
-                <div class="location">Lahore, Pakistan</div>
-                <p>Advanced studies in computer science with focus on software engineering, algorithms, and distributed systems.</p>
-            </div>
-            <div class="education-item">
-                <h3>Bachelor of Computer Science</h3>
-                <div class="institution">University of South Asia</div>
-                <div class="location">Cantt Campus, Lahore, Pakistan</div>
-                <p>Comprehensive computer science program covering programming, databases, software engineering, and web technologies.</p>
-            </div>
-            <div class="education-item">
-                <h3>Intermediate in Computer Science</h3>
-                <div class="institution">Punjab College</div>
-                <div class="location">Campus 5, Lahore, Pakistan</div>
-                <p>Foundation in computer science and mathematics.</p>
-            </div>
-            <div class="education-item">
-                <h3>Matriculation</h3>
-                <div class="institution">The Educators</div>
-                <div class="location">Shadbagh, Lahore, Pakistan</div>
-                <p>High school education with focus on science and mathematics.</p>
-            </div>
-        </div>
-
-        <!-- Certifications & Achievements -->
-        <div class="resume-section">
-            <h2 class="section-title">
-                <i class="fas fa-trophy"></i>
-                Key Achievements
-            </h2>
-            <ul class="achievements">
-                <li>Delivered 50+ successful projects across diverse industries</li>
-                <li>Built applications with 2000+ daily active users</li>
-                <li>Published multiple apps on App Store and Play Store with 10K+ downloads</li>
-                <li>Led development teams and mentored junior developers</li>
-                <li>Expert in full-stack development with MERN stack</li>
-                <li>Specialized in cross-platform mobile app development</li>
-            </ul>
-        </div>
+    <h2>Skills</h2>
+    <div class="cols">
+      <p><strong>Web.</strong> React.js, Next.js, JavaScript, TypeScript, Redux.js</p>
+      <p><strong>Mobile.</strong> React Native, hybrid apps, mobile UI, Xcode, Android Studio, App Store Optimization</p>
+      <p><strong>Backend.</strong> Node.js, Express.js, NestJS, Rails, REST APIs, GraphQL, Strapi</p>
+      <p><strong>Data.</strong> MongoDB, Mongoose, Prisma, PostgreSQL, MySQL, Redis, Supabase, YugabyteDB, pgAdmin</p>
+      <p><strong>Cloud.</strong> AWS Lambda, Elastic Beanstalk, Heroku, Docker, PM2, DevOps</p>
+      <p><strong>AI.</strong> OpenAI, LangChain, Vapi, Twilio, Pinecone, RAG pipelines, voice agents</p>
     </div>
 
-    <button class="print-btn" onclick="window.print()">
-        <i class="fas fa-print"></i>
-        <span>Print / Save as PDF</span>
-    </button>
+    <h2>Selected work</h2>
+    <section class="item">
+      <h3>Blonk executive search platform</h3>
+      <p>React Native app for candidates and recruiters, plus the web and back-office product. Screen revamps and API performance work.</p>
+    </section>
+    <section class="item">
+      <h3>AI voice agents, RAG chatbots and Google Drive agent</h3>
+      <p>Calling agents on Vapi and Twilio, document chatbots with LangChain and Pinecone, and an agent that organises Google Drive.</p>
+    </section>
+    <section class="item">
+      <h3>Public repositories</h3>
+      <p>MyQuranApp and a MERAN stack web app (MongoDB, Express, React, Angular, Node) at github.com/aliraza22-net.</p>
+    </section>
+
+    <h2>Education</h2>
+    <section class="item">
+      <h3>MSCS, Computer Software Engineering</h3>
+      <div class="meta">COMSATS Institute of Information and Technology · Apr 2020 — Jun 2022 · Grade A+</div>
+    </section>
+    <section class="item">
+      <h3>BSCS, Computer Software Engineering</h3>
+      <div class="meta">University of South Asia · Jan 2015 — Jan 2019 · Grade A+</div>
+    </section>
+  </article>
+  <button class="print-btn" type="button" onclick="window.print()">Print / Save as PDF</button>
 </body>
 </html>
-

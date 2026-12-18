@@ -1,801 +1,322 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
-    <title>Ali Raza | Full-Stack Software Engineer</title>
-    <link href="images/ali.png" rel="icon" type="image/png" />
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet" />
-    
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/style.css?v=4.0" />
-    <style>
-      /* Critical CSS to ensure styles load immediately */
-      body { 
-        font-family: 'Poppins', sans-serif;
-        background: #0a0a0f;
-        color: #ffffff;
-        margin: 0;
-        padding: 0;
-      }
-      .navbar {
-        position: fixed;
-        top: 0;
-        left: 0;
-        right: 0;
-        z-index: 1000;
-        background: rgba(10, 10, 15, 0.8);
-      }
-      .hero {
-        min-height: 100vh;
-        display: flex;
-        align-items: center;
-        padding-top: 80px;
-      }
-    </style>
-  </head>
-
-  <body>
-    <!-- Navigation -->
-      <nav class="navbar">
-      <div class="nav-container">
-        <a href="https://aliraza22-net.github.io/alirazaqureshi383.github.io/" class="nav-logo">
-          <span class="logo-text">AR</span>
-        </a>
-        <ul class="nav-menu">
-          <li><a href="#home" class="nav-link">Home</a></li>
-          <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="#skills" class="nav-link">Skills</a></li>
-          <li><a href="#experience" class="nav-link">Experience</a></li>
-          <li><a href="#education" class="nav-link">Education</a></li>
-          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
-        <div class="hamburger">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-      </div>
+<html lang="en" class="no-js">
+<head>
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ali Raza Qureshi | Full Stack &amp; AI Engineer</title>
+  <meta name="description" content="Ali Raza Qureshi is a senior full-stack engineer in Lahore. He builds React, React Native, Node.js and AWS products, including AI voice agents, chatbots and RAG systems." />
+  <link rel="icon" href="images/ali.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=6" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress"></span></div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top"><span class="mark">AR</span> Ali Raza Qureshi</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only" style="position:absolute;left:-999px">Menu</span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Work</a>
+        <a href="#education">Education</a>
+        <a href="cv/resume.html">CV</a>
+        <a class="nav-cta" href="#contact">Contact</a>
       </nav>
+    </div>
+  </header>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-      <div class="hero-background">
-        <div class="gradient-orb orb-1"></div>
-        <div class="gradient-orb orb-2"></div>
-        <div class="gradient-orb orb-3"></div>
-      </div>
-      <div class="hero-content">
-        <div class="hero-text">
-          <div class="hero-badge">
-            <i class="fas fa-code"></i>
-            <span>Full-Stack Software Engineer</span>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Lahore · Open to remote roles</p>
+          <h1>Ali Raza Qureshi</h1>
+          <p class="lede">Senior full-stack engineer building web, mobile and AI products end to end. React, React Native, Node.js, TypeScript and AWS, including voice agents, chatbots and RAG systems.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">See selected work</a>
+            <a class="btn btn-ghost" href="cv/resume.html">View CV</a>
+            <a class="btn btn-ghost" href="cv/Resume.pdf" download>Download PDF</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/ali-raza-qureshi/" target="_blank" rel="noreferrer">LinkedIn</a>
           </div>
-          <h1 class="hero-title">
-            Hi, I'm <span class="gradient-text">Ali Raza</span>
-          </h1>
-          <p class="hero-subtitle">
-            Building <span class="typing-text"></span>
-          </p>
-          <p class="hero-description">
-            Expert in MERN Stack, React Native, Cloud Architecture & Mobile Development
-            with 10+ years of experience crafting scalable solutions
-          </p>
-          <div class="hero-buttons">
-            <a href="#portfolio" class="btn btn-primary">
-              <span>View My Work</span>
-              <i class="fas fa-arrow-right"></i>
-            </a>
-            <a href="cv/resume.html" target="_blank" class="btn btn-secondary" onclick="downloadResume(event)">
-              <span>Download Resume</span>
-              <i class="fas fa-download"></i>
-            </a>
-          </div>
-          <div class="hero-stats">
-            <div class="stat-item">
-              <div class="stat-number">10+</div>
-              <div class="stat-label">Years Experience</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-number">50+</div>
-              <div class="stat-label">Projects Delivered</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-number">20+</div>
-              <div class="stat-label">Technologies</div>
-            </div>
+          <div class="stats">
+            <div class="stat"><strong data-count="9" data-suffix="+">9+</strong><span>Years</span></div>
+            <div class="stat"><strong data-count="50" data-suffix="+">50+</strong><span>Products</span></div>
+            <div class="stat"><strong data-count="5">5</strong><span>Companies</span></div>
           </div>
         </div>
-        <div class="hero-image">
-          <a href="https://aliraza22-net.github.io/alirazaqureshi383.github.io/" class="image-wrapper">
-            <img src="images/ali.png" alt="Ali Raza" />
-            <div class="image-glow"></div>
-          </a>
-          <div class="floating-icons">
-            <div class="floating-icon" style="--delay: 0s">
-              <i class="fab fa-react"></i>
-            </div>
-            <div class="floating-icon" style="--delay: 0.5s">
-              <i class="fab fa-node-js"></i>
-            </div>
-            <div class="floating-icon" style="--delay: 1s">
-              <i class="fab fa-aws"></i>
-            </div>
-            <div class="floating-icon" style="--delay: 1.5s">
-              <i class="fab fa-python"></i>
-            </div>
-            <div class="floating-icon" style="--delay: 2s">
-              <i class="fab fa-js"></i>
-            </div>
-            <div class="floating-icon" style="--delay: 2.5s">
-              <i class="fab fa-docker"></i>
-            </div>
-            <div class="floating-icon" style="--delay: 3s">
-              <i class="fab fa-git-alt"></i>
-            </div>
+        <figure class="portrait">
+          <div class="portrait-frame">
+            <img src="images/ali.jpg" alt="Portrait of Ali Raza Qureshi" />
+            <figcaption>
+              <span class="status"><i></i> Open to remote roles</span>
+              <strong>Full Stack &amp; AI Engineer</strong>
+              <span>Blonk Group · remote from Lahore</span>
+            </figcaption>
           </div>
-        </div>
-      </div>
-      <div class="scroll-indicator">
-        <div class="mouse"></div>
+        </figure>
       </div>
     </section>
 
-    <!-- About Section -->
-    <section class="about" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">About Me</span>
-          <h2 class="section-title">Crafting Digital Excellence</h2>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>React</span><span>React Native</span><span>TypeScript</span><span>Node.js</span><span>AWS</span><span>OpenAI</span><span>LangChain</span><span>RAG</span><span>PostgreSQL</span><span>Docker</span>
+        <span>React</span><span>React Native</span><span>TypeScript</span><span>Node.js</span><span>AWS</span><span>OpenAI</span><span>LangChain</span><span>RAG</span><span>PostgreSQL</span><span>Docker</span>
+      </div>
+    </div>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <div class="index">01 — About</div>
+            <h2>Database to the app store.</h2>
+          </div>
+          <p class="note">Nine years of shipping web, mobile and AI products without handing the work off three times.</p>
         </div>
-        <div class="about-content">
-          <div class="about-image">
-            <div class="image-card">
-              <img src="images/ali.png" alt="Ali Raza" />
-              <div class="card-glow"></div>
-            </div>
-          </div>
-          <div class="about-text">
-            <h3>Full-Stack Software Engineer</h3>
-            <p>
-              I am a passionate full-stack developer with over 10 years of experience specializing in the MERN stack, 
-              React Native, and cloud technologies. I excel at building scalable, high-performance applications that 
-              drive business success.
-            </p>
-            <p>
-              My expertise spans from frontend frameworks like React.js and React Native to backend technologies 
-              including Node.js, Express, MongoDB, and cloud services on AWS. I have successfully delivered 50+ 
-              projects across diverse industries, from e-commerce platforms to mobile applications with 2000+ daily 
-              active users.
-            </p>
-            <div class="about-features">
-              <div class="feature-item">
-                <i class="fas fa-check-circle"></i>
-                <span>10+ Years Professional Experience</span>
-              </div>
-              <div class="feature-item">
-                <i class="fas fa-check-circle"></i>
-                <span>50+ Successful Projects</span>
-              </div>
-              <div class="feature-item">
-                <i class="fas fa-check-circle"></i>
-                <span>Expert in MERN Stack</span>
-              </div>
-              <div class="feature-item">
-                <i class="fas fa-check-circle"></i>
-                <span>Mobile App Development (iOS & Android)</span>
-              </div>
-              <div class="feature-item">
-                <i class="fas fa-check-circle"></i>
-                <span>AWS Cloud Architecture</span>
-              </div>
-              <div class="feature-item">
-                <i class="fas fa-check-circle"></i>
-                <span>Available for Freelance</span>
-              </div>
-            </div>
-            <div class="about-info">
-              <div class="info-group">
-                <div class="info-item">
-                  <span class="info-label">Location:</span>
-                  <span class="info-value">Remote</span>
-                </div>
-                <div class="info-item">
-                  <span class="info-label">Email:</span>
-                  <span class="info-value">ali.raza.qureshi383@gmail.com</span>
-                </div>
-              </div>
-              <div class="info-group">
-                <div class="info-item">
-                  <span class="info-label">Phone:</span>
-                  <span class="info-value">+92 3034093515</span>
-                </div>
-                <div class="info-item">
-                  <span class="info-label">Language:</span>
-                  <span class="info-value">English</span>
-                </div>
-              </div>
-            </div>
-          </div>
+        <div class="about-grid">
+          <article class="panel reveal">
+            <p>You need an engineer who can take a feature from the database to the app store without three hand-offs. I have been doing exactly that for 9+ years.</p>
+            <p>I build web and mobile products with TypeScript, React, React Native, Node.js and AWS. Lately most of my work puts AI inside those products:</p>
+            <ul>
+              <li>AI calling agents that make and handle real voice calls</li>
+              <li>Chatbots that answer from a company’s own documents (RAG)</li>
+              <li>An autonomous agent that organises and manages Google Drive</li>
+            </ul>
+            <p>Across five companies I have shipped mobile apps people use every day, revamped legacy products into modern ones, and tracked down performance problems until they were gone. 50+ projects delivered so far.</p>
+            <p class="stack-label">AI stack</p>
+            <p>OpenAI, LangChain, Vapi, Twilio, Pinecone, RAG pipelines</p>
+            <p class="stack-label">Core stack</p>
+            <p>TypeScript, React, React Native, Redux, Node.js, Express, GraphQL, PostgreSQL, MySQL, MongoDB, YugabyteDB, Redis, Supabase, Strapi, AWS (Lambda, Elastic Beanstalk), Heroku, Docker</p>
+          </article>
+          <aside class="panel side-card reveal">
+            <h3>Now</h3>
+            <p>I work remotely with an international team at Blonk Group and I am open to remote full-stack and AI engineering roles.</p>
+            <div class="fact"><span>Based</span><strong>Lahore, Pakistan</strong></div>
+            <div class="fact"><span>Language</span><strong>English</strong></div>
+            <div class="fact"><span>Email</span><a href="mailto:ali.raza.qureshi383@gmail.com">ali.raza.qureshi383@gmail.com</a></div>
+            <div class="fact"><span>Phone</span><a href="tel:+923034093515">+92 303 4093515</a></div>
+          </aside>
         </div>
       </div>
     </section>
 
-    <!-- Skills Section -->
-    <section class="skills" id="skills">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Technical Expertise</span>
-          <h2 class="section-title">Technologies I Master</h2>
-        </div>
-        <div class="skills-grid">
-          <div class="skill-category">
-            <h3 class="category-title">
-              <i class="fab fa-js"></i>
-              Frontend Development
-            </h3>
-            <div class="skill-items">
-              <div class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">JavaScript (ES6+)</span>
-                  <span class="skill-level">Expert</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress" style="width: 95%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">TypeScript</span>
-                  <span class="skill-level">Expert</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress" style="width: 90%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">React.js</span>
-                  <span class="skill-level">Expert</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress" style="width: 95%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">Next.js</span>
-                  <span class="skill-level">Advanced</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress" style="width: 90%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">HTML5 & CSS3</span>
-                  <span class="skill-level">Expert</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress" style="width: 95%"></div>
-                </div>
-              </div>
-            </div>
+    <section class="section" id="experience">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <div class="index">02 — Experience</div>
+            <h2>Five companies, one thread.</h2>
           </div>
-
-          <div class="skill-category">
-            <h3 class="category-title">
-              <i class="fas fa-mobile-alt"></i>
-              Mobile Development
-            </h3>
-            <div class="skill-items">
-              <div class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">React Native</span>
-                  <span class="skill-level">Expert</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress" style="width: 95%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">Flutter</span>
-                  <span class="skill-level">Advanced</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress" style="width: 85%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">iOS Development</span>
-                  <span class="skill-level">Advanced</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress" style="width: 85%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">Android Development</span>
-                  <span class="skill-level">Advanced</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress" style="width: 90%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">App Store & Play Store</span>
-                  <span class="skill-level">Expert</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress" style="width: 90%"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="skill-category">
-            <h3 class="category-title">
-              <i class="fas fa-server"></i>
-              Backend & Database
-            </h3>
-            <div class="skill-items">
-              <div class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">Node.js</span>
-                  <span class="skill-level">Expert</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress" style="width: 95%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">Express.js</span>
-                  <span class="skill-level">Expert</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress" style="width: 95%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">MongoDB</span>
-                  <span class="skill-level">Expert</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress" style="width: 95%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">Python</span>
-                  <span class="skill-level">Advanced</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress" style="width: 85%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">ASP.NET</span>
-                  <span class="skill-level">Advanced</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress" style="width: 80%"></div>
-                </div>
-              </div>
-            </div>
-        </div>
-
-          <div class="skill-category">
-            <h3 class="category-title">
-              <i class="fas fa-cloud"></i>
-              Cloud & DevOps
-            </h3>
-            <div class="skill-items">
-              <div class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">AWS</span>
-                  <span class="skill-level">Advanced</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress" style="width: 90%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">Docker</span>
-                  <span class="skill-level">Advanced</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress" style="width: 85%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">CI/CD</span>
-                  <span class="skill-level">Advanced</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress" style="width: 85%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">Git & GitHub</span>
-                  <span class="skill-level">Expert</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress" style="width: 95%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">RESTful & GraphQL APIs</span>
-                  <span class="skill-level">Expert</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress" style="width: 95%"></div>
-                </div>
-              </div>
-        </div>
-      </div>
-        </div>
-
-        <div class="skills-showcase">
-          <h3>Additional Technologies</h3>
-          <div class="tech-tags">
-            <span class="tech-tag">Firebase</span>
-            <span class="tech-tag">Redux</span>
-            <span class="tech-tag">Tailwind CSS</span>
-            <span class="tech-tag">SCSS</span>
-            <span class="tech-tag">Socket.io</span>
-            <span class="tech-tag">Jest</span>
-            <span class="tech-tag">Web3</span>
-            <span class="tech-tag">Solidity</span>
-            <span class="tech-tag">GSAP</span>
-            <span class="tech-tag">Framer Motion</span>
-            <span class="tech-tag">PostgreSQL</span>
-            <span class="tech-tag">Redis</span>
-            <span class="tech-tag">Kubernetes</span>
-            <span class="tech-tag">Terraform</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section class="experience" id="experience">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Work Experience</span>
-          <h2 class="section-title">Professional Journey</h2>
+          <p class="note">Full-time roles, most recent first. Open to the next remote one.</p>
         </div>
         <div class="timeline">
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-header">
-                <h3>Full Stack Developer</h3>
-                <span class="timeline-company">Blonk Group</span>
-                <span class="timeline-date">April 2024 – Present · 1 year 9 months</span>
-              </div>
-              <p class="timeline-location">
-                <i class="fas fa-map-marker-alt"></i> WP. Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia · Remote
-              </p>
-              <p class="timeline-description">
-                Leading full-stack development initiatives, architecting scalable solutions, and implementing 
-                DevOps best practices. Working with modern JavaScript frameworks and cloud technologies to 
-                deliver high-performance applications.
-              </p>
-              <div class="timeline-achievements">
-                <span class="achievement-tag">DevOps</span>
-                <span class="achievement-tag">JavaScript</span>
-                <span class="achievement-tag">Full-Stack</span>
-                <span class="achievement-tag">Cloud Architecture</span>
-              </div>
+          <article class="job reveal">
+            <div class="when">Apr 2024 — Present<br />Kuala Lumpur · Remote</div>
+            <div>
+              <h3>Full Stack Developer</h3>
+              <p class="company">Blonk Group · Full-time</p>
+              <ul>
+                <li>Full-stack engineer on Blonk’s executive search platform (web, mobile and back office), working remotely with an international team.</li>
+                <li>Develop and maintain the React Native mobile app used by candidates and recruiters.</li>
+                <li>Delivered revamps across the product, modernising older screens and flows.</li>
+                <li>Improved performance and stability by optimising APIs and app screens.</li>
+              </ul>
+              <div class="chips"><span class="chip">React Native</span><span class="chip">JavaScript</span><span class="chip">DevOps</span><span class="chip">TypeScript</span><span class="chip">Node.js</span></div>
             </div>
-        </div>
-
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-header">
-                <h3>Senior Software Engineer</h3>
-                <span class="timeline-company">Hashlogics</span>
-                <span class="timeline-date">February 2023 – April 2024 · 1 year 3 months</span>
-              </div>
-              <p class="timeline-location">
-                <i class="fas fa-map-marker-alt"></i> Lahore, Punjab, Pakistan · On-site
-              </p>
-              <p class="timeline-description">
-                Led development of enterprise-level applications using MERN stack and TypeScript. 
-                Architected scalable solutions, mentored junior developers, and implemented best practices 
-                for code quality and performance optimization.
-              </p>
-              <div class="timeline-achievements">
-                <span class="achievement-tag">JavaScript</span>
-                <span class="achievement-tag">TypeScript</span>
-                <span class="achievement-tag">MERN Stack</span>
-                <span class="achievement-tag">Team Leadership</span>
-                <span class="achievement-tag">AWS</span>
-              </div>
+          </article>
+          <article class="job reveal">
+            <div class="when">Feb 2023 — Apr 2024<br />Lahore · On-site</div>
+            <div>
+              <h3>Senior Software Engineer</h3>
+              <p class="company">Hashlogics · Full-time</p>
+              <ul>
+                <li>Senior engineer building client web and mobile products end to end.</li>
+                <li>Shipped React Native and React apps for clients, from first build to store release.</li>
+                <li>Revamped and modernised legacy codebases so teams could ship faster.</li>
+                <li>Profiled and optimised slow APIs and screens.</li>
+              </ul>
+              <div class="chips"><span class="chip">React</span><span class="chip">React Native</span><span class="chip">TypeScript</span><span class="chip">Express</span><span class="chip">Strapi</span><span class="chip">Supabase</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span></div>
             </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-header">
-                <h3>Senior Software Engineer</h3>
-                <span class="timeline-company">Aldaim Solutions (#ADS)</span>
-                <span class="timeline-date">October 2020 – February 2023 · 2 years 5 months</span>
-              </div>
-              <p class="timeline-location">
-                <i class="fas fa-map-marker-alt"></i> Lahore, Punjab, Pakistan · On-site
-          </p>
-              <p class="timeline-description">
-                Developed full-stack web applications and cross-platform mobile apps using React Native and Redux. 
-                Built scalable backend APIs, implemented real-time features with Socket.io, and deployed 
-                applications to AWS cloud infrastructure.
-              </p>
-              <div class="timeline-achievements">
-                <span class="achievement-tag">React Native</span>
-                <span class="achievement-tag">Redux.js</span>
-                <span class="achievement-tag">Node.js</span>
-                <span class="achievement-tag">MongoDB</span>
-                <span class="achievement-tag">Firebase</span>
-                <span class="achievement-tag">AWS</span>
-              </div>
-        </div>
-      </div>
-
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-header">
-                <h3>Software Engineer</h3>
-                <span class="timeline-company">Stackup Solutions</span>
-                <span class="timeline-date">November 2018 – October 2020 · 2 years</span>
-              </div>
-              <p class="timeline-location">
-                <i class="fas fa-map-marker-alt"></i> Lahore, Punjab, Pakistan · On-site
-          </p>
-              <p class="timeline-description">
-                Specialized in building high-performance mobile applications for iOS and Android using React Native. 
-                Published multiple apps on App Store and Play Store, achieving 10K+ downloads. 
-                Implemented complex features including real-time chat, push notifications, and payment integrations.
-              </p>
-              <div class="timeline-achievements">
-                <span class="achievement-tag">JavaScript</span>
-                <span class="achievement-tag">TypeScript</span>
-                <span class="achievement-tag">React Native</span>
-                <span class="achievement-tag">Mobile Apps</span>
-                <span class="achievement-tag">App Store</span>
-                <span class="achievement-tag">Play Store</span>
-              </div>
+          </article>
+          <article class="job reveal">
+            <div class="when">Oct 2020 — Feb 2023<br />Lahore · On-site</div>
+            <div>
+              <h3>Senior Software Engineer</h3>
+              <p class="company">Aldaim Solutions (#ADS) · Full-time</p>
+              <ul>
+                <li>Built hybrid mobile apps and web products with React Native, Redux, Next.js and NestJS.</li>
+                <li>Shipped REST APIs and cloud deployments on Heroku and AWS Lambda.</li>
+                <li>Released apps with Xcode and Android Studio, including App Store optimisation.</li>
+              </ul>
+              <div class="chips"><span class="chip">React Native</span><span class="chip">Redux.js</span><span class="chip">Next.js</span><span class="chip">NestJS</span><span class="chip">REST APIs</span><span class="chip">AWS Lambda</span><span class="chip">Heroku</span></div>
             </div>
-        </div>
-
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-header">
-                <h3>Software Engineer</h3>
-                <span class="timeline-company">ID LOGIX (Pvt) Ltd</span>
-                <span class="timeline-date">May 2017 – November 2018 · 1 year 7 months</span>
-              </div>
-              <p class="timeline-location">
-                <i class="fas fa-map-marker-alt"></i> Lahore, Punjab, Pakistan · On-site
-              </p>
-              <p class="timeline-description">
-                Developed cross-platform mobile applications using React Native CLI and Expo. 
-                Collaborated with design teams to implement pixel-perfect UIs, integrated third-party 
-                services, and optimized app performance for better user experience.
-              </p>
-              <div class="timeline-achievements">
-                <span class="achievement-tag">React Native</span>
-                <span class="achievement-tag">React Native CLI</span>
-                <span class="achievement-tag">Expo</span>
-                <span class="achievement-tag">UI/UX</span>
-                <span class="achievement-tag">JavaScript</span>
-              </div>
+          </article>
+          <article class="job reveal">
+            <div class="when">Nov 2018 — Oct 2020<br />Lahore · On-site</div>
+            <div>
+              <h3>Software Engineer</h3>
+              <p class="company">Stackup Solutions · Full-time</p>
+              <ul>
+                <li>Built JavaScript and TypeScript products with MongoDB, Mongoose and Prisma.</li>
+                <li>Designed mobile interfaces and kept services running on AWS Elastic Beanstalk with PM2.</li>
+              </ul>
+              <div class="chips"><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">MongoDB</span><span class="chip">Prisma</span><span class="chip">Mongoose</span><span class="chip">Elastic Beanstalk</span><span class="chip">PM2</span></div>
             </div>
-          </div>
+          </article>
+          <article class="job reveal">
+            <div class="when">May 2017 — Nov 2018<br />Lahore · On-site</div>
+            <div>
+              <h3>Software Engineer</h3>
+              <p class="company">ID LOGIX (Pvt) Ltd · Full-time</p>
+              <ul>
+                <li>Software engineering role in Lahore. This is where nine years of product work started.</li>
+              </ul>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Education Section -->
-    <section class="education" id="education">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Education</span>
-          <h2 class="section-title">Academic Background</h2>
+    <section class="section" id="skills">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <div class="index">03 — Skills</div>
+            <h2>Tools I ship with.</h2>
+          </div>
+          <p class="note">JavaScript passed the LinkedIn Skill Assessment. AI tools are the ones I use on current products.</p>
         </div>
-        <div class="education-grid">
-          <div class="education-card">
-            <div class="education-icon">
-              <i class="fas fa-graduation-cap"></i>
-        </div>
-            <div class="education-content">
-              <h3>Master of Computer Science</h3>
-              <p class="education-institution">COMSATS University</p>
-              <p class="education-location">Lahore, Pakistan</p>
-              <p class="education-description">
-                Advanced studies in computer science with focus on software engineering, 
-                algorithms, and distributed systems.
-              </p>
-        </div>
-      </div>
-
-          <div class="education-card">
-            <div class="education-icon">
-              <i class="fas fa-university"></i>
-            </div>
-            <div class="education-content">
-              <h3>Bachelor of Computer Science</h3>
-              <p class="education-institution">University of South Asia</p>
-              <p class="education-location">Cantt Campus, Lahore</p>
-              <p class="education-description">
-                Comprehensive computer science program covering programming, databases, 
-                software engineering, and web technologies.
-          </p>
-        </div>
-        </div>
-
-          <div class="education-card">
-            <div class="education-icon">
-              <i class="fas fa-book"></i>
-            </div>
-            <div class="education-content">
-              <h3>Intermediate in Computer Science</h3>
-              <p class="education-institution">Punjab College</p>
-              <p class="education-location">Campus 5, Lahore</p>
-              <p class="education-description">
-                Foundation in computer science and mathematics.
-          </p>
-        </div>
-      </div>
-
-          <div class="education-card">
-            <div class="education-icon">
-              <i class="fas fa-school"></i>
-            </div>
-            <div class="education-content">
-              <h3>Matriculation</h3>
-              <p class="education-institution">The Educators</p>
-              <p class="education-location">Shadbagh, Lahore</p>
-              <p class="education-description">
-                High school education with focus on science and mathematics.
-          </p>
-        </div>
-        </div>
+        <div class="skill-groups">
+          <article class="reveal">
+            <h3>Web</h3>
+            <div class="chips"><span class="chip">React.js</span><span class="chip">Next.js</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">Redux.js</span></div>
+          </article>
+          <article class="reveal">
+            <h3>Mobile</h3>
+            <div class="chips"><span class="chip">React Native</span><span class="chip">Hybrid mobile apps</span><span class="chip">Mobile UI</span><span class="chip">Xcode</span><span class="chip">Android Studio</span><span class="chip">App Store Optimization</span></div>
+          </article>
+          <article class="reveal">
+            <h3>Backend</h3>
+            <div class="chips"><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">NestJS</span><span class="chip">Rails</span><span class="chip">REST APIs</span><span class="chip">GraphQL</span><span class="chip">Strapi</span></div>
+          </article>
+          <article class="reveal">
+            <h3>Data</h3>
+            <div class="chips"><span class="chip">MongoDB</span><span class="chip">Mongoose</span><span class="chip">Prisma</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">Redis</span><span class="chip">Supabase</span><span class="chip">YugabyteDB</span><span class="chip">pgAdmin</span></div>
+          </article>
+          <article class="reveal">
+            <h3>Cloud</h3>
+            <div class="chips"><span class="chip">AWS Lambda</span><span class="chip">Elastic Beanstalk</span><span class="chip">Heroku</span><span class="chip">Docker</span><span class="chip">PM2</span><span class="chip">DevOps</span><span class="chip">Cloud Computing</span></div>
+          </article>
+          <article class="reveal">
+            <h3>AI</h3>
+            <div class="chips"><span class="chip">OpenAI</span><span class="chip">LangChain</span><span class="chip">Vapi</span><span class="chip">Twilio</span><span class="chip">Pinecone</span><span class="chip">RAG</span><span class="chip">Voice agents</span></div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Portfolio Section -->
-    <section class="portfolio" id="portfolio">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Portfolio</span>
-          <h2 class="section-title">Featured Projects</h2>
-        </div>
-        <div class="portfolio-filters">
-          <button class="filter-btn active" data-filter="all">All Projects</button>
-          <button class="filter-btn" data-filter="web">Web Apps</button>
-          <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
-          <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
-        </div>
-        <div class="portfolio-grid" id="portfolio-container">
-          <!-- Projects will be dynamically inserted here -->
-                        </div>
-                    </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Get In Touch</span>
-          <h2 class="section-title">Let's Build Something Amazing</h2>
-        </div>
-        <div class="contact-content">
-          <div class="contact-info">
-            <div class="contact-card">
-              <div class="contact-icon">
-                <i class="fas fa-envelope"></i>
-              </div>
-              <h3>Email</h3>
-              <p>ali.raza.qureshi383@gmail.com</p>
-              <a href="mailto:ali.raza.qureshi383@gmail.com">Send Email</a>
-            </div>
-            <div class="contact-card">
-              <div class="contact-icon">
-                <i class="fab fa-whatsapp"></i>
-              </div>
-              <h3>WhatsApp</h3>
-              <p>+92 3034093515</p>
-              <a href="https://wa.me/923034093515" target="_blank">Chat Now</a>
-            </div>
-            <div class="contact-card">
-              <div class="contact-icon">
-                <i class="fas fa-map-marker-alt"></i>
-              </div>
-              <h3>Location</h3>
-              <p>Remote</p>
-              <span>Available Worldwide</span>
-            </div>
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <div class="index">04 — Work</div>
+            <h2>Selected work.</h2>
           </div>
-          <div class="contact-form-wrapper">
-            <form class="contact-form" action="#" method="post">
-              <div class="form-group">
-                <input type="text" name="name" placeholder="Your Name" required />
-              </div>
-              <div class="form-group">
-                <input type="email" name="email" placeholder="Your Email" required />
-              </div>
-              <div class="form-group">
-                <input type="text" name="subject" placeholder="Subject" required />
-              </div>
-              <div class="form-group">
-                <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary">
-                <span>Send Message</span>
-                <i class="fas fa-paper-plane"></i>
-              </button>
-        </form>
-          </div>
+          <p class="note">The product I am on now, the AI work around it, and public code.</p>
+        </div>
+        <div class="work-grid">
+          <article class="work-card reveal">
+            <span class="tag">Current · Blonk Group</span>
+            <h3>Executive search platform</h3>
+            <p>Web, mobile and back office for candidates and recruiters. I maintain the React Native app, revamp older screens, and tighten APIs so the product stays stable.</p>
+            <div class="chips"><span class="chip">React Native</span><span class="chip">Node.js</span><span class="chip">DevOps</span></div>
+          </article>
+          <article class="work-card reveal">
+            <span class="tag">AI products</span>
+            <h3>Voice agents, RAG and Drive</h3>
+            <p>Calling agents that place and handle real voice calls, chatbots that answer from a company’s own documents, and an agent that organises Google Drive.</p>
+            <div class="chips"><span class="chip">OpenAI</span><span class="chip">LangChain</span><span class="chip">Vapi</span><span class="chip">Twilio</span><span class="chip">Pinecone</span></div>
+          </article>
+          <article class="work-card reveal">
+            <span class="tag">Hashlogics</span>
+            <h3>Client web and mobile apps</h3>
+            <p>React and React Native products taken from first build through store release, with legacy rewrites and work on slow APIs and screens.</p>
+            <div class="chips"><span class="chip">React</span><span class="chip">React Native</span><span class="chip">Strapi</span><span class="chip">Supabase</span></div>
+          </article>
+          <article class="work-card reveal">
+            <span class="tag">Public code</span>
+            <h3>MyQuranApp &amp; MERAN stack</h3>
+            <p>Two public repositories: a Quran app, and a MERAN stack web app (MongoDB, Express, React, Angular, Node).</p>
+            <div class="work-links">
+              <a href="https://github.com/aliraza22-net/MyQuranApp" target="_blank" rel="noreferrer">MyQuranApp</a>
+              <a href="https://github.com/aliraza22-net/MERAN-stack-Project" target="_blank" rel="noreferrer">MERAN stack</a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-      <div class="container">
-        <div class="footer-content">
-          <div class="footer-text">
-            <p>&copy; 2024 Ali Raza. All Rights Reserved.</p>
-            <p>Built with passion using modern web technologies</p>
-          </div>
-          <div class="footer-social">
-            <a href="https://github.com/aliraza22-net" target="_blank" class="social-link">
-              <i class="fab fa-github"></i>
-            </a>
-            <a href="https://www.linkedin.com/in/ali-raza-qureshi-66a39023a" target="_blank" class="social-link">
-              <i class="fab fa-linkedin"></i>
-            </a>
-            <a href="mailto:ali.raza.qureshi383@gmail.com" class="social-link">
-              <i class="fas fa-envelope"></i>
-            </a>
+    <section class="section" id="education">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <div class="index">05 — Education</div>
+            <h2>Two degrees, both A+.</h2>
           </div>
         </div>
+        <div class="edu-cards">
+          <article class="edu-card reveal">
+            <span class="tag">Apr 2020 — Jun 2022</span>
+            <h3>MSCS, Computer Software Engineering</h3>
+            <p>COMSATS Institute of Information and Technology</p>
+            <strong>Grade A+</strong>
+          </article>
+          <article class="edu-card reveal">
+            <span class="tag">Jan 2015 — Jan 2019</span>
+            <h3>BSCS, Computer Software Engineering</h3>
+            <p>University of South Asia</p>
+            <strong>Grade A+</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="wrap contact-grid">
+        <div class="panel reveal">
+          <div class="index">06 — Contact</div>
+          <h2>Open to remote full-stack and AI roles.</h2>
+          <p>Message me on LinkedIn or email ali.raza.qureshi383@gmail.com. This site is static, so the buttons open your mail or chat app directly.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:ali.raza.qureshi383@gmail.com">Email Ali</a>
+            <a class="btn btn-ghost" href="cv/resume.html">Open CV</a>
+          </div>
+        </div>
+        <div class="contact-list reveal">
+          <a href="https://www.linkedin.com/in/ali-raza-qureshi/" target="_blank" rel="noreferrer">LinkedIn<small>linkedin.com/in/ali-raza-qureshi</small></a>
+          <a href="https://github.com/aliraza22-net" target="_blank" rel="noreferrer">GitHub<small>github.com/aliraza22-net</small></a>
+          <a href="https://wa.me/923034093515" target="_blank" rel="noreferrer">WhatsApp<small>+92 303 4093515</small></a>
+          <a href="mailto:ali.raza.qureshi383@gmail.com">Email<small>ali.raza.qureshi383@gmail.com</small></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Ali Raza Qureshi. Lahore, Pakistan.</p>
+      <p><a href="https://aliraza22-net.github.io/alirazaqureshi383.github.io/">aliraza22-net.github.io</a></p>
     </div>
-    </footer>
-
-    <!-- Scripts -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"></script>
-    <script src="js/app.js?v=4.0"></script>
-    <script>
-      // Function to open resume in new window
-      function downloadResume(e) {
-        e.preventDefault();
-        // Open resume in new window - user can click print button when ready
-        window.open('cv/resume.html', '_blank');
-      }
-    </script>
-  </body>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
 </html>
